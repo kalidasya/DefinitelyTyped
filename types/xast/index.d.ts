@@ -6,7 +6,7 @@ import type { Data as UnistData, Literal as UnistLiteral, Node as UnistNode, Par
  * Info associated with an element.
  */
 export interface Attributes {
-    [name: string]: string | null | undefined;
+    [name: string]: string | number | null | undefined;
 }
 
 /**
